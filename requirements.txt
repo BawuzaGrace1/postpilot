@@ -1,0 +1,11 @@
+streamlit>=1.40
+langchain>=0.3
+langchain-core>=0.3
+langchain-openai>=0.2
+langchain-anthropic>=0.3
+langchain-google-genai>=2.0   # optional: only needed for Gemini
+langgraph>=0.2.60
+requests>=2.31
+python-dotenv>=1.0
+pytest>=8.0
+deepeval>=2.0                 # only needed for evals/run_eval.py
